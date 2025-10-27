@@ -1,0 +1,65 @@
+{
+  "term": "Spring",
+  "year": "2006",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Biological Engineering",
+      "Biomaterials"
+    ],
+    [
+      "Science",
+      "Biology",
+      "Molecular Biology"
+    ],
+    [
+      "Engineering",
+      "Biological Engineering",
+      "Biotechnology"
+    ],
+    [
+      "Engineering",
+      "Biological Engineering",
+      "Synthetic Biology"
+    ],
+    [
+      "Engineering",
+      "Nanotechnology"
+    ]
+  ],
+  "legacy_uid": "ccac4bc2-db9c-08a4-122a-ed9f5188edc1",
+  "instructors": {
+    "content": [
+      "afa998a1-c316-cf1f-be7d-d63eea289663"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "9c4127c2-192a-8223-60d0-0de4774d1c47",
+    "website": "20-462j-molecular-principles-of-biomaterials-spring-2006"
+  },
+  "course_title": "Molecular Principles of Biomaterials",
+  "course_description": "This course covers the analysis and design at a molecular scale of materials used in contact with biological systems, including biotechnology and biomedical engineering. Topics include molecular interactions between bio- and synthetic molecules and surfaces; design, synthesis, and processing approaches for materials that control cell functions; and application of state-of-the-art materials science to problems in tissue engineering, drug delivery, vaccines, and cell-guiding surfaces.\n",
+  "department_numbers": [
+    "20",
+    "3"
+  ],
+  "extra_course_numbers": "3.962J",
+  "primary_course_number": "20.462J",
+  "course_image_thumbnail": {
+    "content": "a4d97037-02c6-9b1e-710e-56e697c40f0d",
+    "website": "20-462j-molecular-principles-of-biomaterials-spring-2006"
+  },
+  "learning_resource_types": [
+    "Problem Sets with Solutions",
+    "Exams with Solutions",
+    "Lecture Notes"
+  ],
+  "site_uid": "08a51ffa-e97b-407d-a432-1c5b041006e2",
+  "site_short_id": "20.462j-spring-2006",
+  "site_url_path": "courses/20-462j-molecular-principles-of-biomaterials-spring-2006",
+  "title": "Course Metadata"
+}
